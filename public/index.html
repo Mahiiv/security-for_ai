@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Security for AI</title>
+    <meta
+      name="description"
+      content="A visual, interactive course in protecting AI applications. Learn with illustrated examples, quizzes and a cloud capacity simulator."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="course.js"></script>
+    <script defer src="art.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <button id="menu" aria-label="Course menu">☰</button
+      ><a class="brand" href="#/1/1"
+        ><svg
+          width="35"
+          height="38"
+          viewBox="0 0 36 40"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.3"
+        >
+          <path
+            fill="#b6a1ff"
+            stroke="#231e2b"
+            d="M18 2Q25 7 33 8v11Q32 31 18 38Q4 31 3 19V8Q11 7 18 2Z"
+          />
+          <path
+            fill="#fffbea"
+            stroke="#231e2b"
+            d="M18 9Q19 18 27 19Q19 20 18 29Q17 20 9 19Q17 18 18 9Z"
+          /></svg
+        >Security for AI</a
+      >
+      <nav>
+        <button id="learn">Learn</button><button id="lab">Capacity lab</button
+        ><button id="terms">Glossary</button>
+      </nav>
+      <button id="search" aria-label="Search lessons">
+        <span>Search lessons</span><kbd>Ctrl K</kbd></button
+      ><button id="theme"></button>
+    </header>
+    <div id="layout">
+      <aside></aside>
+      <main></main>
+    </div>
+    <dialog>
+      <button id="close" aria-label="Close">×</button>
+      <section></section>
+    </dialog>
+    <noscript>Enable JavaScript to explore the course.</noscript>
+  </body>
+</html>
