@@ -210,10 +210,28 @@ footer .bar,
 footer a {
   font-size: 14px;
 }
-footer a {
+footer > a {
   justify-content: center;
   margin: 0;
   color: var(--muted);
+}
+.credit {
+  text-align: center;
+  color: var(--muted);
+  font: 14px/1.5 Arial, sans-serif;
+  margin-top: 6px;
+}
+.credit strong {
+  display: block;
+  color: var(--ink);
+  font-size: 16px;
+  margin: 2px 0;
+}
+.credit a {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  color: var(--accent);
 }
 progress {
   width: 100%;

@@ -56,7 +56,16 @@ function sidebar() {
           .join("")}</details>`,
     )
     .join("")}</div>
-<footer><div class="bar">Progress <b>${done.size} / 24</b></div><progress max="24" value="${done.size}"></progress><a href="https://github.com/Mahiiv/security-for_ai" target="_blank" rel="noopener">Source on GitHub ↗</a></footer>`;
+<footer>
+  <div class="bar">Progress <b>${done.size} / 24</b></div>
+  <progress max="24" value="${done.size}"></progress>
+  <a href="https://github.com/Mahiiv/security-for_ai" target="_blank" rel="noopener">Source on GitHub ↗</a>
+  <div class="credit">
+    Created and maintained by
+    <strong>Mohit Kumar Singh</strong>
+    © 2026 · <a href="https://github.com/Mahiiv" target="_blank" rel="noopener">@Mahiiv</a>
+  </div>
+</footer>`;
 }
 function chapter() {
   return starts.findIndex((n) => n > i) - 1;
